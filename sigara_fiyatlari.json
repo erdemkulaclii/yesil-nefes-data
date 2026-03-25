@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-03-03",
+  "last_updated": "2026-03-25",
   "currency": "TRY",
   "brands": [
-    { "name": "Marlboro", "price": 92.00, "per_pack": 20 },
-    { "name": "Parliament", "price": 95.00, "per_pack": 20 },
-    { "name": "Camel", "price": 89.00, "per_pack": 20 },
-    { "name": "Winston", "price": 85.00, "per_pack": 20 },
-    { "name": "Lucky Strike", "price": 87.00, "per_pack": 20 },
-    { "name": "L&M", "price": 82.00, "per_pack": 20 },
-    { "name": "Muratti", "price": 80.00, "per_pack": 20 },
-    { "name": "Tekel 2000", "price": 72.00, "per_pack": 20 },
-    { "name": "Samsun", "price": 68.00, "per_pack": 20 },
-    { "name": "Monte Carlo", "price": 75.00, "per_pack": 20 }
+    { "name": "Marlboro", "price": 110.00, "per_pack": 20 },
+    { "name": "Parliament", "price": 115.00, "per_pack": 20 },
+    { "name": "Camel", "price": 105.00, "per_pack": 20 },
+    { "name": "Winston", "price": 110.00, "per_pack": 20 },
+    { "name": "Lucky Strike", "price": 100.00, "per_pack": 20 },
+    { "name": "L&M", "price": 105.00, "per_pack": 20 },
+    { "name": "Muratti", "price": 107.00, "per_pack": 20 },
+    { "name": "Tekel 2000", "price": 100.00, "per_pack": 20 },
+    { "name": "Samsun", "price": 105.00, "per_pack": 20 },
+    { "name": "Monte Carlo", "price": 100.00, "per_pack": 20 }
   ]
 }
